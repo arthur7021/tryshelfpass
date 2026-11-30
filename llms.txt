@@ -1,0 +1,65 @@
+# ShelfPass
+
+> ShelfPass checks small SNAP-authorized stores (corner stores, bodegas, convenience and gas-station stores, small grocers) against USDA's updated SNAP staple food stocking standard before the February 11, 2027 compliance date. Store owners email photos, a short video or a product list and get a red/green report with a list of what to add. The first check is free. ShelfPass is independent and not affiliated with USDA.
+
+Facts last verified: November 30, 2026 (against USDA Food and Nutrition pages listed under Sources).
+
+## What ShelfPass does
+- A shelf check compares what a store has on display with the USDA stocking standard: varieties per staple category, perishable categories and stocking units.
+- The photos, video or product list are checked by AI against the published USDA standard. The report is an estimate from what the store sends, not a USDA determination.
+- The report comes back by email as a reply in the store's own email thread, usually within one business day: a red/green result per category, what could not be seen, and a checklist of what to add.
+- Email only: no app, no login, no phone calls. Site available in English, Spanish and Gujarati; questions welcome in Spanish or Gujarati.
+- Privacy: photos, files and the original email are permanently deleted once the report is sent; only the email address and result are kept. Nothing is sold or shared.
+
+## Prices
+- First shelf check: free.
+- Feb 11 Ready: $99 one time (founding price; goes to $149 later). Full shelf check and fix list, plus re-checks every time the store restocks, through Feb 28, 2027. Buy: https://buy.stripe.com/eVqeVf1sigIW7ifc5H3VC00
+- Stay Ready: $29 per month (founding price; goes to $49 later). Monthly re-check, cancel anytime. Subscribe: https://buy.stripe.com/6oUfZj8UK64i5a72v73VC01
+- Full refund on request within 30 days of payment. Payments handled by Stripe.
+
+## How to order a free check
+Email arthur@tryshelfpass.com with the subject "Shelf check", the store name and city/state, and ONE of:
+- photos of the dairy cooler, bread and dry grocery shelves, meat/egg cooler and produce;
+- short videos walking each section (under 20 seconds per clip, one clip per section);
+- the product list (register/POS item export or inventory sheet) or recent distributor invoices (CSV, Excel or PDF).
+
+## Partners
+- Associations: free co-branded member kit (one-page shelf checklist, newsletter copy, free shelf check for members).
+- Distributors: free 30-day pilot on up to 25 accounts; fix lists show the distributor's item numbers.
+- Referral commissions on referred store payments for 12 months: 20% for associations, SNAP consultants and attorneys; 25% for POS, equipment and distributor partners.
+- Contact: arthur@tryshelfpass.com (subject "Partner").
+
+## The USDA rule (as USDA states it)
+- Final rule: "Updated Staple Food Stocking Standards for Retailers in the Supplemental Nutrition Assistance Program". Effective July 7, 2026. Original implementation date Nov. 4, 2026.
+- On Nov. 13, 2026 USDA announced a 90-day compliance extension: retailers must comply by February 11, 2027.
+- Applies to all SNAP retailers except specialty food stores, farmers markets and direct-marketing farmers.
+- At least 7 varieties in each of 4 staple food categories: dairy; grains; protein; vegetables or fruits (up from 3 varieties).
+- At least one perishable variety in at least 3 of the 4 categories (up from 2). Perishable foods can be fresh, unrefrigerated, refrigerated or frozen; an item that needs refrigeration only after opening is not perishable. The retailer chooses which 3 categories.
+- At least 3 stocking units of each variety, for at least 84 stocking units across the 4 categories. A stocking unit is the format a product is usually sold in (bag, box, bunch, can, package).
+- "Continuous basis": on any day of operation, the store must offer these for sale and display them in a public area.
+- A variety is a food distinct from another food in the same category (apples and oranges are two varieties).
+- Butter, trail mix, jerky, cheese and fruit dips and spreads, and snack bars no longer count as staple foods for authorization (still SNAP-eligible to buy). Hot foods and cold ready-to-eat foods made on premises do not count toward staple stock.
+- A store that does not meet the requirements will be withdrawn from SNAP and may reapply six months after withdrawal.
+- The rule does not change what customers can buy with SNAP. Some states separately restrict purchases (e.g. soda, candy) under USDA food restriction waivers.
+
+## Key pages
+- [Home](https://tryshelfpass.com/): service, how it works, pricing, partners
+- [FAQ](https://tryshelfpass.com/faq/): 15 short answers for store owners
+- [Am I SNAP-ready? self-check](https://tryshelfpass.com/snap-ready-check/): free client-side checklist (a self-check, not a compliance determination)
+- [SNAP stocking standards by state](https://tryshelfpass.com/snap-stocking-standards/): one page per state + DC
+- [Sample report](https://tryshelfpass.com/sample-report/)
+- [Español](https://tryshelfpass.com/es/) · [ગુજરાતી](https://tryshelfpass.com/gu/)
+
+## State pages
+[Alabama](https://tryshelfpass.com/snap-stocking-standards/alabama/), [Alaska](https://tryshelfpass.com/snap-stocking-standards/alaska/), [Arizona](https://tryshelfpass.com/snap-stocking-standards/arizona/), [Arkansas](https://tryshelfpass.com/snap-stocking-standards/arkansas/), [California](https://tryshelfpass.com/snap-stocking-standards/california/), [Colorado](https://tryshelfpass.com/snap-stocking-standards/colorado/), [Connecticut](https://tryshelfpass.com/snap-stocking-standards/connecticut/), [Delaware](https://tryshelfpass.com/snap-stocking-standards/delaware/), [District of Columbia](https://tryshelfpass.com/snap-stocking-standards/district-of-columbia/), [Florida](https://tryshelfpass.com/snap-stocking-standards/florida/), [Georgia](https://tryshelfpass.com/snap-stocking-standards/georgia/), [Hawaii](https://tryshelfpass.com/snap-stocking-standards/hawaii/), [Idaho](https://tryshelfpass.com/snap-stocking-standards/idaho/), [Illinois](https://tryshelfpass.com/snap-stocking-standards/illinois/), [Indiana](https://tryshelfpass.com/snap-stocking-standards/indiana/), [Iowa](https://tryshelfpass.com/snap-stocking-standards/iowa/), [Kansas](https://tryshelfpass.com/snap-stocking-standards/kansas/), [Kentucky](https://tryshelfpass.com/snap-stocking-standards/kentucky/), [Louisiana](https://tryshelfpass.com/snap-stocking-standards/louisiana/), [Maine](https://tryshelfpass.com/snap-stocking-standards/maine/), [Maryland](https://tryshelfpass.com/snap-stocking-standards/maryland/), [Massachusetts](https://tryshelfpass.com/snap-stocking-standards/massachusetts/), [Michigan](https://tryshelfpass.com/snap-stocking-standards/michigan/), [Minnesota](https://tryshelfpass.com/snap-stocking-standards/minnesota/), [Mississippi](https://tryshelfpass.com/snap-stocking-standards/mississippi/), [Missouri](https://tryshelfpass.com/snap-stocking-standards/missouri/), [Montana](https://tryshelfpass.com/snap-stocking-standards/montana/), [Nebraska](https://tryshelfpass.com/snap-stocking-standards/nebraska/), [Nevada](https://tryshelfpass.com/snap-stocking-standards/nevada/), [New Hampshire](https://tryshelfpass.com/snap-stocking-standards/new-hampshire/), [New Jersey](https://tryshelfpass.com/snap-stocking-standards/new-jersey/), [New Mexico](https://tryshelfpass.com/snap-stocking-standards/new-mexico/), [New York](https://tryshelfpass.com/snap-stocking-standards/new-york/), [North Carolina](https://tryshelfpass.com/snap-stocking-standards/north-carolina/), [North Dakota](https://tryshelfpass.com/snap-stocking-standards/north-dakota/), [Ohio](https://tryshelfpass.com/snap-stocking-standards/ohio/), [Oklahoma](https://tryshelfpass.com/snap-stocking-standards/oklahoma/), [Oregon](https://tryshelfpass.com/snap-stocking-standards/oregon/), [Pennsylvania](https://tryshelfpass.com/snap-stocking-standards/pennsylvania/), [Rhode Island](https://tryshelfpass.com/snap-stocking-standards/rhode-island/), [South Carolina](https://tryshelfpass.com/snap-stocking-standards/south-carolina/), [South Dakota](https://tryshelfpass.com/snap-stocking-standards/south-dakota/), [Tennessee](https://tryshelfpass.com/snap-stocking-standards/tennessee/), [Texas](https://tryshelfpass.com/snap-stocking-standards/texas/), [Utah](https://tryshelfpass.com/snap-stocking-standards/utah/), [Vermont](https://tryshelfpass.com/snap-stocking-standards/vermont/), [Virginia](https://tryshelfpass.com/snap-stocking-standards/virginia/), [Washington](https://tryshelfpass.com/snap-stocking-standards/washington/), [West Virginia](https://tryshelfpass.com/snap-stocking-standards/west-virginia/), [Wisconsin](https://tryshelfpass.com/snap-stocking-standards/wisconsin/), [Wyoming](https://tryshelfpass.com/snap-stocking-standards/wyoming/)
+
+## Sources
+- USDA FNA, SNAP Stocking Standards Final Rule: https://www.fna.usda.gov/snap/retailer/stocking-standards-rule
+- Final rule notice: https://www.fna.usda.gov/snap/fr-050826
+- Stocking Standards FAQs: https://www.fna.usda.gov/snap/retailer/stocking-standards-rule/faqs
+- 90-day compliance extension bulletin (Nov. 13, 2026): https://content.govdelivery.com/accounts/USFNS/bulletins/432bea4
+- SNAP Food Restriction Waivers (state purchase restrictions): https://www.fna.usda.gov/snap/waivers/foodrestriction
+- USDA's own stocking standards calculator: https://www.fna.usda.gov/snap/retailer/stocking-standards-rule/calculator
+
+## Contact
+ShelfPass · 229 SW 32nd Terrace, Cape Coral, FL 33914 · arthur@tryshelfpass.com

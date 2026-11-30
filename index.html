@@ -23,10 +23,13 @@
     <meta name="theme-color" content="#17603F" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests" />
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://tryshelfpass.com/#org", "name": "ShelfPass", "url": "https://tryshelfpass.com/", "logo": "https://tryshelfpass.com/apple-touch-icon.png", "email": "arthur@tryshelfpass.com", "founder": {"@type": "Person", "name": "Arthur"}, "address": {"@type": "PostalAddress", "streetAddress": "229 SW 32nd Terrace", "addressLocality": "Cape Coral", "addressRegion": "FL", "postalCode": "33914", "addressCountry": "US"}, "contactPoint": {"@type": "ContactPoint", "contactType": "customer support", "email": "arthur@tryshelfpass.com", "availableLanguage": ["English", "Spanish", "Gujarati"]}}, {"@type": "WebSite", "@id": "https://tryshelfpass.com/#website", "url": "https://tryshelfpass.com/", "name": "ShelfPass", "publisher": {"@id": "https://tryshelfpass.com/#org"}, "inLanguage": ["en", "es", "gu"]}, {"@type": "Service", "@id": "https://tryshelfpass.com/#service", "name": "ShelfPass SNAP stocking standard shelf check", "serviceType": "SNAP retailer stocking standard shelf check", "description": "Small SNAP-authorized stores email photos, a short video or a product list; the shelf is checked by AI against USDA's updated SNAP staple food stocking standard (7 varieties in each of 4 categories, a perishable in 3, at least 84 units) and a red/green report with a list of what to add comes back by email, usually within one business day. Independent; not a USDA determination.", "provider": {"@id": "https://tryshelfpass.com/#org"}, "areaServed": {"@type": "Country", "name": "United States"}, "audience": {"@type": "BusinessAudience", "audienceType": "SNAP-authorized convenience stores, corner stores, bodegas and small grocers"}, "offers": [{"@type": "Offer", "name": "First shelf check", "price": "0", "priceCurrency": "USD", "url": "https://tryshelfpass.com/#pricing", "description": "Free first check: red/green result per category and a list of what to add."}, {"@type": "Offer", "name": "Feb 11 Ready", "price": "99", "priceCurrency": "USD", "url": "https://buy.stripe.com/eVqeVf1sigIW7ifc5H3VC00", "description": "One-time founding price (goes to $149 later): full shelf check and fix list, plus re-checks every time you restock through Feb 28, 2027."}, {"@type": "Offer", "name": "Stay Ready", "price": "29", "priceCurrency": "USD", "url": "https://buy.stripe.com/6oUfZj8UK64i5a72v73VC01", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "29", "priceCurrency": "USD", "billingDuration": "P1M", "unitCode": "MON"}, "description": "Monthly founding price (goes to $49 later): a monthly re-check of your shelves, cancel anytime."}]}]}</script>
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
     <script type="module" crossorigin src="./assets/main-BDPe1Wt-.js"></script>
+    <script type="module" crossorigin src="./assets/pages-kme5qIOv.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/main-BLwZT9Lg.css">
+    <link rel="stylesheet" crossorigin href="./assets/pages-DFaLl0Sd.css">
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -37,6 +40,7 @@
           <a href="#rule" class="nav-link">The rule</a>
           <a href="#pricing" class="nav-link">Pricing</a>
           <a href="#partners" class="nav-link">Partners</a>
+          <a href="./faq/" class="nav-link">FAQ</a>
           <span class="lang" aria-label="Language"><span class="lang-on" aria-current="true">EN</span><a href="./es/" hreflang="es" lang="es" title="Ver en español">ES</a><a href="./gu/" hreflang="gu" lang="gu" title="ગુજરાતીમાં જુઓ">GU</a></span>
           <a href="mailto:arthur@tryshelfpass.com?subject=Shelf%20check" class="nav-email">Email us</a>
         </nav>
@@ -133,7 +137,9 @@
 
           <div class="cta-row">
             <a class="btn btn-primary" href="mailto:arthur@tryshelfpass.com?subject=Shelf%20check">Check my shelves for free</a>
+            <a class="btn btn-ghost" href="./snap-ready-check/">Am I SNAP-ready? 2-minute self-check</a>
           </div>
+          <p class="fine">Looking for your state? See <a href="./snap-stocking-standards/">SNAP stocking standards by state</a>.</p>
 
           <p class="sources">Sources: USDA Food and Nutrition Service — <a href="https://www.fna.usda.gov/snap/retailer/stocking-standards-rule" target="_blank" rel="noopener">SNAP Stocking Standards Final Rule</a>, <a href="https://www.fna.usda.gov/snap/fr-050826" target="_blank" rel="noopener">Final Rule notice</a>, <a href="https://content.govdelivery.com/accounts/USFNS/bulletins/432bea4" target="_blank" rel="noopener">90-day compliance extension bulletin</a>. ShelfPass is an independent service and is not affiliated with USDA. Only USDA decides whether a store stays authorized.</p>
         </div>
@@ -291,6 +297,7 @@
             <summary>Can I call?</summary>
             <p>We work by email only, so you get everything in writing. Email <a href="mailto:arthur@tryshelfpass.com">arthur@tryshelfpass.com</a>.</p>
           </details>
+          <p class="fine faq-more">More answers about the rule in the <a href="./faq/">full SNAP stocking standard FAQ</a>.</p>
         </div>
       </section>
 
@@ -320,6 +327,7 @@
 
     <footer class="site-footer">
       <div class="wrap">
+        <p class="foot-links"><a href="./snap-ready-check/">Am I SNAP-ready? self-check</a> · <a href="./snap-stocking-standards/">SNAP stocking rules by state</a> · <a href="./faq/">FAQ</a></p>
         <p><strong>ShelfPass</strong> · 229 SW 32nd Terrace, Cape Coral, FL 33914 · <a href="mailto:arthur@tryshelfpass.com">arthur@tryshelfpass.com</a></p>
         <p class="small">Privacy: everything you send (photos, videos and lists) is deleted after your report, never shared or sold.</p>
         <p class="small">Independent service, not affiliated with the U.S. Department of Agriculture. Reports are estimates, not USDA determinations. <a href="#terms">Refund and terms</a> · © 2026 ShelfPass.</p>
